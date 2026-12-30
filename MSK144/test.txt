@@ -1,0 +1,23 @@
+# made-up pings (tests/mkwav.c)
+wait 1000
+fit
+shot 1_empty.png
+audio pings.wav
+wait 20000
+msk
+fit
+shot 2_heard.png
+ui touch 200 245
+wait 500
+fit
+shot 3_tuned.png
+ui dial MAIN 40
+ui dial MULTI 3
+wait 300
+fit
+ui touch 40 245
+wait 300
+fit
+shot 4_cleared.png
+ui key EXIT
+wait 200
